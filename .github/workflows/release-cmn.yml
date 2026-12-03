@@ -75,7 +75,7 @@ jobs:
         shell: cmd
         working-directory: Deploy
         run: |
-            C:\Miniconda3\Scripts\conda.exe run -n caiman_release pyinstaller --clean --noconfirm pack_caiman_run.spec
+            C:\Miniconda3\Scripts\conda.exe run -n caiman_release pyinstaller --clean --noconfirm pack_caiman.spec
             echo === DIST TREE ===
             dir /s /b dist
 
