@@ -40,7 +40,7 @@ jobs:
       - name: Install caiman deps with conda-forge
         shell: cmd
         run: |
-          C:\Miniconda3\Scripts\conda.exe install -n caiman_release -c conda-forge pyinstaller caiman -y
+          C:\Miniconda3\Scripts\conda.exe install -n caiman_release -c conda-forge pyinstaller caiman=1.11.4 setuptools=81.0.0 -y
           C:\Miniconda3\Scripts\conda.exe run -n caiman_release python -c "import caiman; print('Caiman version:', getattr(caiman,'__version__','?'))"
 
       - name: caimanmanager install (detect path and export)
